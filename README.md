@@ -75,11 +75,6 @@ The main objective of this project is to:
 
 ---
 
-## 📸 Screenshots / Diagrams
-(Add architecture diagrams showing EventBridge → Lambda → SNS → CloudWatch flow)
-
----
-
 ## 🧾 Author
 **Dipali Kshirsagar**  
 💼 Cloud & DevOps Enthusiast  
